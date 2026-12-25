@@ -1,0 +1,432 @@
+{
+"classname" "worldspawn"
+"MaxRange" "8192"
+"mapversion" "220"
+"wad" "/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/ajawad.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/cached.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/chateau.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/cs_747.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/cs_assault.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/cs_bdog.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/cs_cbble.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/cs_dust.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/cs_havana.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/cs_office.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/cstraining.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/cstrike.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/de_airstrip.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/de_aztec.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/de_piranesi.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/de_storm.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/de_vertigo.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/decals.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/itsitaly.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/n0th1ng.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/prodigy.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/tempdecal.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/torntextures.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/cstrike/tswad.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/valve/cached.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/valve/decals.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/valve/fonts.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/valve/gfx.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/valve/halflife.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/valve/liquids.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/valve/spraypaint.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/valve/tempdecal.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/valve/xeno.wad;/home/ainz/.wine/dosdevices/c:/Games/Counter-Strike_1.6_Russian/My_maps/map/author.wad"
+"_generator" "J.A.C.K. 1.1.3773 Freeware (vpHalfLife)"
+{
+( 2064 3400 128 ) ( 2064 3400 96 ) ( 2064 -712 128 ) AZGRASS [ 0 1 0 -40 ] [ 0 0 -1 0 ] 0 1 1
+( -2048 -712 128 ) ( -2048 -712 96 ) ( -2048 3400 128 ) AZGRASS [ 0 1 0 -40 ] [ 0 0 -1 0 ] 0 1 1
+( 2064 -712 128 ) ( 2064 -712 96 ) ( -2048 -712 128 ) AZGRASS [ -1 0 0 24 ] [ 0 0 -1 0 ] 0 1 1
+( -2048 3400 128 ) ( -2048 3400 96 ) ( 2064 3400 128 ) AZGRASS [ -1 0 0 24 ] [ 0 0 -1 0 ] 0 1 1
+( 2064 3400 128 ) ( 2064 -712 128 ) ( -2048 3400 128 ) AZGRASS [ 0 1 0 96 ] [ 1 0 0 -24 ] 0 1 1
+( -2048 -712 96 ) ( 2064 -712 96 ) ( -2048 3400 96 ) AZGRASS [ 0 1 0 -40 ] [ 1 0 0 -24 ] 0 1 1
+}
+{
+( -2048 -712 2048 ) ( -2048 -712 2016 ) ( -2048 3400 2048 ) SKY [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 2064 3400 2048 ) ( 2064 3400 2016 ) ( 2064 -712 2048 ) SKY [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -2048 3400 2048 ) ( -2048 3400 2016 ) ( 2064 3400 2048 ) SKY [ 1 0 0 12 ] [ 0 0 -1 0 ] 0 1 1
+( 2064 -712 2048 ) ( 2064 -712 2016 ) ( -2048 -712 2048 ) SKY [ 1 0 0 12 ] [ 0 0 -1 0 ] 0 1 1
+( 2064 -712 2048 ) ( -2048 -712 2048 ) ( 2064 3400 2048 ) SKY [ 1 0 0 12 ] [ 0 -1 0 0 ] 0 1 1
+( -2048 3400 2016 ) ( -2048 -712 2016 ) ( 2064 3400 2016 ) SKY [ 1 0 0 12 ] [ 0 -1 0 0 ] 0 1 1
+}
+{
+( -2048 -712 2016 ) ( -2048 -712 128 ) ( -2048 -680 2016 ) SKY [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( 2064 -680 2016 ) ( 2064 -680 128 ) ( 2064 -712 2016 ) SKY [ 0 1 0 0 ] [ 0 0 -1 0 ] 0 1 1
+( -2048 -680 2016 ) ( -2048 -680 128 ) ( 2064 -680 2016 ) SKY [ 1 0 0 4 ] [ 0 0 -1 0 ] 0 1 1
+( 2064 -712 2016 ) ( 2064 -712 128 ) ( -2048 -712 2016 ) SKY [ 1 0 0 4 ] [ 0 0 -1 0 ] 0 1 1
+( 2064 -712 2016 ) ( -2048 -712 2016 ) ( 2064 -680 2016 ) SKY [ 1 0 0 4 ] [ 0 -1 0 0 ] 0 1 1
+( -2048 -680 128 ) ( -2048 -712 128 ) ( 2064 -680 128 ) SKY [ 1 0 0 4 ] [ 0 -1 0 0 ] 0 1 1
+}
+{
+( 2064 3400 2016 ) ( 2064 3400 128 ) ( 2064 3368 2016 ) SKY [ 0 1 0 4 ] [ 0 0 -1 0 ] 0 1 1
+( -2048 3368 2016 ) ( -2048 3368 128 ) ( -2048 3400 2016 ) SKY [ 0 1 0 -0 ] [ 0 0 -1 0 ] 0 1 1
+( 2064 3368 2016 ) ( 2064 3368 128 ) ( -2048 3368 2016 ) SKY [ 1 0 0 12 ] [ 0 0 -1 0 ] 0 1 1
+( -2048 3400 2016 ) ( -2048 3400 128 ) ( 2064 3400 2016 ) SKY [ 1 0 0 4 ] [ 0 0 -1 0 ] 0 1 1
+( -2048 3400 128 ) ( -2048 3368 128 ) ( 2064 3400 128 ) WDGRAIN256C [ 1 0 0 68 ] [ 0 -1 0 240 ] 0 1 1
+( 2064 3368 2016 ) ( -2048 3368 2016 ) ( 2064 3400 2016 ) WDGRAIN256C [ 1 0 0 68 ] [ 0 -1 0 240 ] 0 1 1
+}
+{
+( 2064 3368 2016 ) ( 2064 3368 128 ) ( 2064 -712 2016 ) SKY [ 0 1 0 4 ] [ 0 0 -1 0 ] 0 1 1
+( 2032 -712 2016 ) ( 2032 -712 128 ) ( 2032 3368 2016 ) SKY [ 0 1 0 12 ] [ 0 0 -1 0 ] 0 1 1
+( 2032 3368 2016 ) ( 2032 3368 128 ) ( 2064 3368 2016 ) WDGRAIN256C [ -1 0 0 72 ] [ 0 0 -1 0 ] 0 1 1
+( 2064 -712 2016 ) ( 2064 -712 128 ) ( 2032 -712 2016 ) SKY [ -1 0 0 8 ] [ 0 0 -1 0 ] 0 1 1
+( 2032 -712 128 ) ( 2064 -712 128 ) ( 2032 3368 128 ) WDGRAIN256C [ 0 1 0 -36 ] [ 1 0 0 -72 ] 0 1 1
+( 2064 3368 2016 ) ( 2064 -712 2016 ) ( 2032 3368 2016 ) WDGRAIN256C [ 0 1 0 -36 ] [ 1 0 0 -72 ] 0 1 1
+}
+{
+( -2048 -680 2016 ) ( -2048 -680 128 ) ( -2048 3400 2016 ) SKY [ 0 1 0 -4 ] [ 0 0 -1 0 ] 0 1 1
+( -2016 3400 2016 ) ( -2016 3400 128 ) ( -2016 -680 2016 ) SKY [ 0 1 0 -4 ] [ 0 0 -1 0 ] 0 1 1
+( -2016 -680 2016 ) ( -2016 -680 128 ) ( -2048 -680 2016 ) SKY [ -1 0 0 -8 ] [ 0 0 -1 0 ] 0 1 1
+( -2048 3400 2016 ) ( -2048 3400 128 ) ( -2016 3400 2016 ) SKY [ -1 0 0 -8 ] [ 0 0 -1 0 ] 0 1 1
+( -2016 3400 2016 ) ( -2016 -680 2016 ) ( -2048 3400 2016 ) SKY [ 0 1 0 -4 ] [ 1 0 0 8 ] 0 1 1
+( -2048 -680 128 ) ( -2016 -680 128 ) ( -2048 3400 128 ) SKY [ 0 1 0 -4 ] [ 1 0 0 8 ] 0 1 1
+}
+{
+( -2016 -656 288 ) ( -2016 -656 128 ) ( -2016 3368 288 ) C_BLDG4_2 [ 0 1 0 0 ] [ 0 0 -1 32 ] 0 1 1
+( -1984 3368 288 ) ( -1984 3368 128 ) ( -1984 -656 288 ) C_BLDG4_2 [ 0 1 0 0 ] [ 0 0 -1 32 ] 0 1 1
+( -2016 3368 288 ) ( -2016 3368 128 ) ( -1984 3368 288 ) C_BLDG4_2 [ 1 0 0 16 ] [ 0 0 -1 32 ] 0 1 1
+( -1984 -656 288 ) ( -1984 -656 128 ) ( -2016 -656 288 ) C_BLDG4_2 [ 1 0 0 16 ] [ 0 0 -1 32 ] 0 1 1
+( -1984 -656 288 ) ( -2016 -656 288 ) ( -1984 3368 288 ) C_BLDG4_2 [ 1 0 0 16 ] [ 0 -1 0 0 ] 0 1 1
+( -2016 3368 128 ) ( -2016 -656 128 ) ( -1984 3368 128 ) C_BLDG4_2 [ 1 0 0 16 ] [ 0 -1 0 0 ] 0 1 1
+}
+{
+( 2032 3368 288 ) ( 2032 3368 128 ) ( 2032 -680 288 ) C_BLDG4_2 [ 0 1 0 24 ] [ 0 0 -1 -96 ] 0 1 1
+( 2000 -680 288 ) ( 2000 -680 128 ) ( 2000 3368 288 ) C_BLDG4_2 [ 0 1 0 24 ] [ 0 0 -1 -96 ] 0 1 1
+( 2032 -680 288 ) ( 2032 -680 128 ) ( 2000 -680 288 ) C_BLDG4_2 [ 1 0 0 -32 ] [ 0 0 -1 -96 ] 0 1 1
+( 2000 3368 288 ) ( 2000 3368 128 ) ( 2032 3368 288 ) C_BLDG4_2 [ 1 0 0 -32 ] [ 0 0 -1 -96 ] 0 1 1
+( 2000 3368 128 ) ( 2000 -680 128 ) ( 2032 3368 128 ) C_BLDG4_2 [ 1 0 0 -32 ] [ 0 -1 0 -24 ] 0 1 1
+( 2032 -680 288 ) ( 2000 -680 288 ) ( 2032 3368 288 ) C_BLDG4_2 [ 1 0 0 -32 ] [ 0 -1 0 -24 ] 0 1 1
+}
+{
+( -1984 3336 288 ) ( -1984 3336 128 ) ( -1984 3368 288 ) C_BLDG4_2 [ 0 1 0 -40 ] [ 0 0 -1 0 ] 0 1 1
+( 2000 3368 288 ) ( 2000 3368 128 ) ( 2000 3336 288 ) C_BLDG4_2 [ 0 1 0 -40 ] [ 0 0 -1 0 ] 0 1 1
+( -1984 3368 288 ) ( -1984 3368 128 ) ( 2000 3368 288 ) C_BLDG4_2 [ 1 0 0 -16 ] [ 0 0 -1 0 ] 0 1 1
+( 2000 3336 288 ) ( 2000 3336 128 ) ( -1984 3336 288 ) C_BLDG4_2 [ 1 0 0 -16 ] [ 0 0 -1 0 ] 0 1 1
+( 2000 3336 288 ) ( -1984 3336 288 ) ( 2000 3368 288 ) C_BLDG4_2 [ 1 0 0 -16 ] [ 0 -1 0 104 ] 0 1 1
+( -1984 3368 128 ) ( -1984 3336 128 ) ( 2000 3368 128 ) C_BLDG4_2 [ 1 0 0 -16 ] [ 0 -1 0 104 ] 0 1 1
+}
+{
+( -1984 -680 288 ) ( -1984 -680 128 ) ( -1984 -648 288 ) C_BLDG4_2 [ 0 1 0 8 ] [ 0 0 -1 0 ] 0 1 1
+( 2000 -648 288 ) ( 2000 -648 128 ) ( 2000 -680 288 ) C_BLDG4_2 [ 0 1 0 8 ] [ 0 0 -1 0 ] 0 1 1
+( -1984 -648 288 ) ( -1984 -648 128 ) ( 2000 -648 288 ) C_BLDG4_2 [ 1 0 0 -16 ] [ 0 0 -1 0 ] 0 1 1
+( 2000 -680 288 ) ( 2000 -680 128 ) ( -1984 -680 288 ) C_BLDG4_2 [ 1 0 0 -16 ] [ 0 0 -1 0 ] 0 1 1
+( 2000 -680 288 ) ( -1984 -680 288 ) ( 2000 -648 288 ) C_BLDG4_2 [ 1 0 0 -16 ] [ 0 -1 0 -72 ] 0 1 1
+( -1984 -648 128 ) ( -1984 -680 128 ) ( 2000 -648 128 ) C_BLDG4_2 [ 1 0 0 -16 ] [ 0 -1 0 -72 ] 0 1 1
+}
+}
+{
+"classname" "info_player_start"
+"origin" "-1660 384 168"
+}
+{
+"classname" "light_environment"
+"_light" "255 215 165 180"
+"pitch" "-30"
+"angles" "0 45 0"
+"_ambient" "150 185 235 80"
+"origin" "-8 1408 1960"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1606 1541 166"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1744 1542 166"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1744 1921 168"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1606 1920 168"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1774 2680 168"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1636 2679 168"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1774 2301 166"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1636 2300 166"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1774 1186 168"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1636 1185 168"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1774 807 166"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1636 806 166"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1744 48 166"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1606 47 166"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1606 426 168"
+}
+{
+"classname" "info_player_deathmatch"
+"origin" "1744 427 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1824 380 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1824 764 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1660 768 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1824 -8 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1660 -4 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1802 1940 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1638 1944 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1802 1556 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1638 1560 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1802 1168 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1638 1172 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1824 2324 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1660 2328 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1824 2708 168"
+}
+{
+"classname" "info_player_start"
+"origin" "-1660 2712 168"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-500 1155 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-785 899 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "986 3101 126"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-1893 -317 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "794 131 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "756 1283 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "1850 -509 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "1692 515 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "1722 1571 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "1308 2611 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-1752 643 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-1716 1395 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-1236 2691 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-436 3267 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "567 2547 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-69 1955 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-16 787 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-325 3 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-1003 -285 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "506 -509 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "1805 3171 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "1611 2243 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-1047 2115 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-370 2659 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-1752 2579 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-1699 2963 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-1033 1475 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "-1129 451 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "170 1267 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "1095 659 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "755 1859 128"
+}
+{
+"classname" "armoury_entity"
+"count" "1"
+"item" "15"
+"origin" "238 2931 128"
+}
+{
+"classname" "func_illusionary"
+"skin" "-1"
+"zhlt_lightflags" "0"
+"rendercolor" "0 0 0"
+"rendermode" "4"
+"renderfx" "0"
+"renderamt" "255"
+{
+( 806 3336 272 ) ( 806 3336 142 ) ( 806 3335 272 ) CXBRICKFBRKN [ 0 1 0 -50 ] [ 0 0 -1 6 ] 0 1 1
+( 306 3335 272 ) ( 306 3335 142 ) ( 306 3336 272 ) CXBRICKFBRKN [ 0 1 0 -50 ] [ 0 0 -1 6 ] 0 1 1
+( 806 3335 272 ) ( 806 3335 142 ) ( 306 3335 272 ) {LOGO [ 1 0 0 208 ] [ 0 0 -1 16 ] 0 1 1
+( 306 3336 272 ) ( 306 3336 142 ) ( 806 3336 272 ) CXBRICKFBRKN [ 1 0 0 44 ] [ 0 0 -1 6 ] 0 1 1
+( 306 3336 142 ) ( 306 3335 142 ) ( 806 3336 142 ) CXBRICKFBRKN [ 1 0 0 44 ] [ 0 -1 0 50 ] 0 1 1
+( 806 3335 272 ) ( 306 3335 272 ) ( 806 3336 272 ) CXBRICKFBRKN [ 1 0 0 44 ] [ 0 -1 0 50 ] 0 1 1
+}
+}
